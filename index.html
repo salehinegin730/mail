@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css?family=RobotoDraft" rel="stylesheet" type="text/css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'RobotoDraft';
+
+        }
+
+        #contentmeta>a {
+            display: inline-block;
+            padding: 15px 30px;
+            text-align: center;
+            background-color: #f2f2f2;
+            text-decoration: none;
+        }
+        .modal-btn{
+            margin-left: 30%;
+        }
+    </style>
+
+    <!-- <link rel="stylesheet" href="style.css"> -->
+</head>
+
+<body>
+    <main class="container-fluid">
+        <section class="row">
+
+            <aside class=" col-md-4">
+
+                <div>
+                    <!-- <img src="https://placehold.co/50x10" alt="" class="img-fluid w-100"> -->
+                     <img src="https://picsum.photos/50/10?random2" alt="" class="img-fluid w-100">
+                </div>
+                <div class="text-bg-dark p-4">
+                    <p>
+                        <!-- Button trigger modal -->
+                        <button type="button" class="modal-btn btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#exampleModal">
+                            New Massage
+                        </button>
+                    </p>
+                </div>
+                <div class="">
+
+                    <div class="accordion" id="accordionExample">
+                        <div class="accordion-item ">
+                            <h2 class="accordion-header ">
+                                <button class="accordion-button bg-danger text-white" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true"
+                                    aria-controls="collapseOne">
+                                    <p>inbox(3)</p>
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <div class="mailsender " onclick="showmail(0)">
+                                        <img src="https://placehold.co/50" alt="" class="senderpic">
+                                        <span class="contactname text-muted"> Borge Refsnes</span>
+                                        <p class="subject">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                                            Blanditiis recusandae maxime vero id molestias, </p>
+
+                                    </div>
+                                    <div class="mt-3 mailsender " onclick="showmail(1)">
+                                        <div class="mailsender">
+                                            <img src="https://placehold.co/50" alt="" class="senderpic">
+
+                                            <span class=" contactname text-muted"> Jane Doe </span>
+                                            <p class="subject">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                                                Blanditiis recusandae maxime vero id molestias, </p>
+
+                                        </div>
+                                        <div class="mt-3 mailsender " onclick="showmail(2)">
+                                            <img src="https://placehold.co/50" alt="" class="senderpic">
+                                            <span class="contactname text-muted"> John Doe </span>
+                                            <p class="subject">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                                                Blanditiis recusandae maxime vero id molestias,
+                                            </p>
+
+                                        </div>
+
+
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+
+
+                    </div>
+                    <div class="p-4">
+                        <p>sent</p>
+                    </div>
+                    <div class="p-4">
+                        <p>Drafts</p>
+                    </div>
+                    <div class="p-4">
+                        <p>Trash</p>
+                    </div>
+                    <!-- <div class="row ">
+
+                    <details>
+                        <summary>inbox(3)</summary>
+                        <section class="d-block">
+
+                            <div class="card ">
+                                <li><a class="text-decoration-none" href="#" onclick="getmail(0)">Borge Refsnes</a></li>
+                                <p>
+                                    Hello, i just wanted to let you know that i'll be home at
+                                </p>
+                            </div>
+
+
+
+
+                            <div class="card ">
+                                <li><a class="text-decoration-none" href="#" onclick="getmail(1)">Jane Doe</a></li>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                            </div>
+
+
+
+                            <div class="card ">
+                                <li><a class="text-decoration-none" href="#" onclick="getmail(2)">John Doe</a></li>
+                                <p>Welcome.</p>
+                            </div>
+
+                        </section>
+                    </details>
+
+
+                    <button class="asidebtn d-block">sent</button>
+                    <button class="asidebtn d-block">draft</button>
+                    <button class="asidebtn d-block">trash</button>
+                </div> -->
+            </aside>
+            <article class="col-md-8">
+
+                <!-- <div id="contentavatar">
+                    <img src="https://placehold.co/5" alt="" class="img-fluid w-25">
+                </div>
+                <div id="contentsubject" class="text-muted">Subject: Remember Me </dix>
+                    <div id="contentmeta">
+                        <a href="#">Reply</a>
+                        <a href="">Forward</a>
+                    </div>
+                    <div id="contentbody">
+                        <p>Hello, i just wanted to let you know that i'll be home at lorem ipsum dolor sit amet,
+                            consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna
+                            aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+                            ex ea commodo consequat. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+                            officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod
+                            tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+                            exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                            laboris nisi ut aliquip ex ea commodo consequat. Excepteur sint occaecat cupidatat non
+                            proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur
+                            adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+                            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                            consequat.
+
+                        </p>
+                        <p>
+                            Best Regards,
+                            Borge Refsnes
+                        </p> -->
+
+                <!-- </div> -->
+
+                <div id="contactavatar"></div>
+                <div id="from"></div>
+                <div id="contentsubject"></div>
+                <div id="senddate"></div>
+                <div id="contentmailbody"></div>
+                <div id="contentsignature"></div>
+
+            </article>
+
+        </section>
+
+    </main>
+
+
+
+
+
+
+
+
+
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <section>
+                    <div class="modal-body d-block">
+                        <label for="">to</label>
+                        <input class="d-block" type="text">
+
+
+                        <label for="">form</label>
+                        <input class="d-block" type="text">
+
+
+                        <label for="">Subject</label>
+                        <input class="d-block" type="text">
+
+                        <textarea placeholder="whats on your mind"></textarea>
+                </section>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary">Save changes</button>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <script>
+        // const contentavatar = document.getElementById
+        // const contentsubject = document.getElementById
+        // const contentmeta = document.getElementById
+        // const contentbody = document.getElementById
+
+        const contentavatar = document.getElementById("contentavatar");
+        const contentfrom = document.getElementById("from")
+        const contentsubject = document.getElementById("contentsubject");
+        const contentsenddate = document.getElementById("senddate");
+        const contentbody = document.getElementById("contentbody");
+        const contentsignature = document.getElementById("contentsignature");
+        const mail = [
+            {
+                contactavatar: "",
+                from: "from Borge Refsnes",
+                subject: "Borge Refsnes",
+                senddate: "Sep 27, 2015",
+                mailbody: "  Hello, i just wanted to let you know that i'll be home at lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Excepteur sint occaecat",
+                signature: "  Best Regards "
+            },
+            {
+                contactavatar: "",
+                from: " From Jane Doe,,",
+                subject: "None  ",
+                senddate: "Sep 15, 2015",
+                mailbody: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim",
+                signature: " Forever yours Jane"
+            },
+            {
+                contactavatar: "",
+                subject: "None ",
+                from: " From Jane Doe",
+                senddate: "Sep 25, 2015.",
+                mailbody: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+                signature: "Forever  yours  Jane "
+            }
+
+        ];
+        function mail(para) {
+            contentavatar.innerHTML = mails[para].contentavatar;
+            contentfrom.innerHTML = mails[para].from;
+            contentsubject.innerHTML = mails[para].contentsubject;
+            contentsenddate.innerHTML = mails[para].senddate;
+            contentbody.innerHTML = mails[para].contentbody;
+            contentsignature.innerHTML = mails[para].contentsignature;
+
+
+        }
+      
+
+        
+        getmail(0);
+    </script>
+
+    <!-- <script> 
+
+
+    // const mail = [
+    // {
+    // contactavatar: "avatar1.png",
+    // // from: "Borge Refsnes",
+    // subject: "Remember Me",
+    // senddate: " From Borge Refsnes Sep 27, 2015",
+    // mailbody: "Hello, I just wanted to let you know...",
+    // signature: "Borge"
+    // },
+    // {
+    // contactavatar: "avatar2.png",
+    // // from: "John Doe",
+    // subject: "None",
+    // senddate: " From Jane Doe Sep 26, 2015",
+    // mailbody: "Welcome to the website!",
+    // signature: "John"
+    // },
+    // {
+    // contactavatar: "avatar3.png",
+    // // from: "Jane Doe",
+    // subject: "None",
+    // senddate: " From John Doe Sep 25, 2015",
+    // mailbody: "Lorem ipsum dolor sit amet, consectetur adipiscing elit...",
+    // signature: "Forever yours, Jane"
+    // }
+    // ];
+
+    // function getmail(index) {
+    // contentavatar.src = mail[index].contactavatar;
+    // contentsubject.innerHTML = mail[index].subject;
+    // contentmeta.innerHTML = 'From ${mail[index].from} ,${mail[index].senddate}';
+    // contentbody.innerHTML = mail[index].mailbody;
+    // contentsignature.innerHTML = mail[index].signature;
+    // }
+
+    // getmail(0);
+    </script> -->
+
+
+</body>
+
+</html>
